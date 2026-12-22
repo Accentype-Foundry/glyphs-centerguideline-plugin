@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
+<plist version="3.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
@@ -21,7 +21,7 @@
 	<key>productPageURL</key>
 	<string>https://github.com/Accentype-Foundry/glyphs-centerguideline-plugin</string>
 	<key>productReleaseNotes</key>
-	<string>Initial release with multi-language support and smart diagonals.</string>
+	<string>Initial release with smart diagonals.</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright, Miklós Ferencz, 2026</string>
 	<key>NSPrincipalClass</key>
