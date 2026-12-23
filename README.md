@@ -2,55 +2,50 @@
 
 ![Enhanced Center Guideline Screenshot](assets/images/centerguideline.png)
 
-A **Glyphs 3** plugin to quickly generate centered guidelines between selected objects. Works with node-to-node, node-to-guide, and guide-to-guide selections.
+A **Glyphs 3** plugin that **creates one new guide between selected objects**: nodes, guides, or a node and a guide. It is a menu command rather than a live display, and supports diagonal guides based on your selection.
+
+## What it is for
+
+Select two stem edges, two guides, or a node and a guide to place a new guide between them.
+
+| You select | The new guide goes |
+| --- | --- |
+| 2 or more nodes | through the average position of the nodes |
+| 2 guides | halfway between the two guide origins |
+| 1 node and 1 guide | between the node and the guide origin |
+
+| Direction | Result |
+| --- | --- |
+| Horizontal | a horizontal guide |
+| Vertical | a vertical guide |
+| Diagonal (between lines) | follows the selected guide, the average of two guides, or the line/stem described by the nodes |
+| Diagonal (perpendicular) | at 90° to the selected guide(s), or to the line from the first to the last selected node |
+
+For a diagonal stem, select its four corners and choose *Diagonal (between lines)*. With diagonal guides, the resulting position depends on each guide's origin (handle).
 
 ## Installation
 
-1. 💾 **Download the plugin:** Go to the [Latest Release](https://github.com/Accentype-Foundry/glyphs-centerguideline-plugin/releases/tag/v1.1.0) page and download the `CenterGuideline.glyphsPlugin.zip` file.
-2. 📦 **Unzip the file:** Locate the downloaded `.zip` file and double-click to extract it.
-3. 🚀 **Install:** Double-click the `CenterGuideline.glyphsPlugin` file. Glyphs will ask if you want to install it. Confirm and restart Glyphs.
-
----
-
-## How to find it?
-
-Once installed and Glyphs is restarted, you’ll find the tool here:
-
-**Edit → Enhanced Center Guideline**
-
----
+1. Download the plugin from the [Latest Release](https://github.com/Accentype-Foundry/glyphs-centerguideline-plugin/releases/tag/v1.1.0) (`CenterGuideline.glyphsPlugin.zip`).
+2. Unzip the archive.
+3. Double-click `CenterGuideline.glyphsPlugin`, confirm the prompt in Glyphs, and restart Glyphs.
 
 ## Usage
 
-1. Select at least 2 nodes, 2 guides, or one of each.
-2. Go to **Edit → Enhanced Center Guideline** or use the shortcut:  
-   **`Cmd + Opt + Ctrl + g`**
-3. Select the desired orientation from the popup dialog:  
-   * **Horizontal / Vertical**  
-   * **Diagonal (Perpendicular)** – Useful for slanted stems.  
-   * **Diagonal (Between Lines)** – Averages the angle of selected guides.
-
----
-
-## Features
-
-* **Context-Aware** – Calculates midpoints and angles based on your selection.  
-* **Smart Diagonals** – Creates diagonal guidelines and can calculate perpendicular diagonals based on your selection for precise positioning.
-
----
+1. Select nodes and/or guides (at most 2 guides; at least 2 items total).
+2. Open **Edit → Enhanced Center Guideline…** or press **`Cmd + Opt + Ctrl + G`**.
+3. Choose an orientation from the dialog:
+   - **Horizontal / Vertical**
+   - **Diagonal (Perpendicular)** – Useful for slanted stems.
+   - **Diagonal (Between Lines)** – Follows the selected line(s) or stem geometry.
 
 ## Requirements
 
-* **Glyphs 3.2** or later (supports multiple principal classes).  
-* **Python** must be installed and active in Glyphs Preferences.
-
----
+- **Glyphs 3.2** or later.
+- **Python** installed and enabled in Glyphs.
 
 ## Contributing
 
-Suggestions and bug reports are welcome! If the plugin crashes, check **Window → Macro Panel** for error logs and include them in your issue report.
-
----
+Bug reports and suggestions are welcome. If something fails, include the log from **Window → Macro Panel**.
 
 ## License
 
